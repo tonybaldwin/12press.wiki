@@ -8,6 +8,6 @@
 ***
 
 
-[12Press CODE REPOSITORY HERE](https://github.com/tonybaldwin/12press)
+**[12Press CODE REPOSITORY HERE](https://github.com/tonybaldwin/12press)**
 
 [Contact TonyB](https://github.com/tonybaldwin) - the initial author of this software.
