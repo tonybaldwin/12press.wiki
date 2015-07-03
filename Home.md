@@ -7,3 +7,5 @@
 ![12Press](http://12ptest.liberame.org/images/12pnavbutton.png)
 
 [12Press Code](https://github.com/tonybaldwin/12press)
+
+[Contact Tony B](https://github.com/tonybaldwin] - the initial author of this software.
