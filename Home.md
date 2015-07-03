@@ -6,6 +6,6 @@
 
 ![12Press](http://12ptest.liberame.org/images/12pnavbutton.png)
 
-[12Press Code](https://github.com/tonybaldwin/12press)
+[12Press CODE REPOSITORY HERE](https://github.com/tonybaldwin/12press)
 
 [Contact TonyB](https://github.com/tonybaldwin) - the initial author of this software.
