@@ -2,7 +2,7 @@
 
 _This stuff needs done:_
 
-1. stay clean and hack on this platform
+1. **Stay Clean** and hack on this platform
 2. Go to a meeting
 3. Call Sponsor
 4. Write Steps
