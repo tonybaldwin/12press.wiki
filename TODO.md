@@ -8,4 +8,6 @@ _This stuff needs done:_
 4. make default timezone use configurable.
 5. **EDIT MEETINGS/EVENTS IN ADMIN.**
 5. write some documentation.
+6. write a proper installation script that will secure /admin/ with .htpass, or
+7. implement user auth/security by other means for /admin/ (in the DB?)
 
