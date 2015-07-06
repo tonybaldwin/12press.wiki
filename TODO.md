@@ -8,7 +8,7 @@ _This stuff needs done:_
 4. ~~add NA readings~~ **DONE!**
 5. get my area customizations out of origin/master
 6. make default timezone use configurable, as well as site and page titles (like instead of "12press- something", "GNHANA - something".
-7. **EDIT MEETINGS/EVENTS IN ADMIN.**
+7. **DEBUG EDIT/ADD MEETINGS/EVENTS IN ADMIN (admin stuff needs lotso work, I entered all our area meetings/events by hand in the cli here.**
 8. write some documentation.
 9. write a proper installation script that will secure /admin/ with .htpass, or
 10. implement user auth/security by other means for /admin/ (in the DB?)
