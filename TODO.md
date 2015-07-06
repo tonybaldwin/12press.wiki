@@ -12,6 +12,6 @@ _This stuff needs done:_
 8. write some documentation.
 9. write a proper installation script that will secure /admin/ with .htpass, or
 10. implement user auth/security by other means for /admin/ (in the DB?)
-11. make a branch for my local area (ignoring config this time).
+11. make a branch for my local area (**ignore admin/config.php this time. do NOT publish DB credentials - DOH!**).
 
 
